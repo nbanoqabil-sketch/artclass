@@ -1,3 +1,0 @@
-# artclass
-
-Initial project setup.

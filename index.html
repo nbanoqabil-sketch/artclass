@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hearthloom — Textiles studio</title>
+    <meta
+      name="description"
+      content="Hearthloom is a small textiles studio for cotton, wool, and silk: cloth, color, and the weave you can read by hand."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Outfit:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <svg class="mark" viewBox="0 0 42 42" aria-hidden="true">
+          <rect width="42" height="42" fill="#243652" />
+          <path d="M6 8h2v26H6zM12 8h2v26h-2zM18 8h2v26h-2zM24 8h2v26h-2zM30 8h2v26h-2z" fill="#f3ecdf" />
+          <path d="M5 12h32v2H5zM5 20h32v2H5zM5 28h32v2H5z" fill="#9a7340" />
+        </svg>
+        <span>Hearthloom<small>Textiles studio</small></span>
+      </a>
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+      <label class="nav-button" for="nav-toggle">Menu</label>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="cloth.html">Cloth</a>
+        <a href="mill.html">The mill</a>
+        <a href="visit.html">Visit</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="wrap hero">
+        <div>
+          <p class="eyebrow">Cotton · wool · silk</p>
+          <h1>Cloth with a grain you can feel.</h1>
+          <p class="lede">
+            Hearthloom is a teaching mill for textiles. We keep the steps visible:
+            fiber to yarn, yarn to weave, dye sitting in the thread instead of on top of it.
+          </p>
+          <div class="actions">
+            <a class="button" href="cloth.html">Browse the cloth</a>
+            <a class="button ghost" href="mill.html">How the mill works</a>
+          </div>
+        </div>
+        <div class="swatch-stage" aria-hidden="true">
+          <div class="swatch swatch--linen swatch--hero">
+            <p class="swatch-label">Plain weave linen</p>
+          </div>
+          <div class="swatch swatch--indigo swatch--float">
+            <p class="swatch-label">Indigo stripe</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="band">
+        <div class="wrap">
+          <p><strong>Plain, twill, satin</strong><span>Three bindings, endless cloth</span></p>
+          <p><strong>Plant dyes</strong><span>Indigo, madder, weld, and walnut</span></p>
+          <p><strong>Open benches</strong><span>Looms you can sit at and try</span></p>
+        </div>
+      </div>
+
+      <section>
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Fibers we keep on the shelf</h2>
+            <p>Each fiber takes color and wear differently. The cloth starts with that choice, not with a print.</p>
+          </div>
+          <div class="fiber-grid">
+            <article class="fiber">
+              <div class="swatch swatch--linen"></div>
+              <div class="copy">
+                <h3>Cotton &amp; linen</h3>
+                <p>Cool, crisp plant fibers. They soften with washing and hold a clear plain weave.</p>
+              </div>
+            </article>
+            <article class="fiber">
+              <div class="swatch swatch--wool"></div>
+              <div class="copy">
+                <h3>Wool</h3>
+                <p>Warm, springy, and happy in twill. A herringbone coat cloth starts here.</p>
+              </div>
+            </article>
+            <article class="fiber">
+              <div class="swatch swatch--silk"></div>
+              <div class="copy">
+                <h3>Silk</h3>
+                <p>Long filaments with a quiet sheen. Best for satin bindings and light scarves.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Lengths on the table</h2>
+            <p>A short list from the current warp. Full notes live in the cloth catalog.</p>
+          </div>
+          <div class="catalog">
+            <article class="cloth-card">
+              <div class="swatch swatch--indigo"></div>
+              <div class="copy">
+                <h3>River stripe</h3>
+                <p>Indigo-dyed cotton with undyed weft. Shirts, cushion covers, summer quilts.</p>
+                <div class="meta"><span>Cotton</span><span>Plain weave</span></div>
+              </div>
+            </article>
+            <article class="cloth-card">
+              <div class="swatch swatch--herringbone"></div>
+              <div class="copy">
+                <h3>Yard herringbone</h3>
+                <p>Worsted wool in a broken twill. The diagonal flips so the cloth lies flat.</p>
+                <div class="meta"><span>Wool</span><span>Twill</span></div>
+              </div>
+            </article>
+            <article class="cloth-card">
+              <div class="swatch swatch--ikat"></div>
+              <div class="copy">
+                <h3>Market ikat</h3>
+                <p>Yarn dyed in reserved patches before it ever meets the loom. Edges stay soft.</p>
+                <div class="meta"><span>Cotton</span><span>Ikat</span></div>
+              </div>
+            </article>
+            <article class="cloth-card">
+              <div class="swatch swatch--silk"></div>
+              <div class="copy">
+                <h3>Lamp silk</h3>
+                <p>A satin binding that shifts from cream to brass as the cloth turns in the light.</p>
+                <div class="meta"><span>Silk</span><span>Satin</span></div>
+              </div>
+            </article>
+          </div>
+          <p class="actions"><a class="button ghost" href="cloth.html">Open the full catalog</a></p>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="section-head">
+            <h2>From fiber to finished length</h2>
+            <p>Every class in the mill follows the same four moves.</p>
+          </div>
+          <div class="steps">
+            <article>
+              <em>01</em>
+              <h3>Choose</h3>
+              <p>Pick a fiber for hand, warmth, and how it will take dye.</p>
+            </article>
+            <article>
+              <em>02</em>
+              <h3>Spin</h3>
+              <p>Twist staple or reel filament into a yarn with a steady thickness.</p>
+            </article>
+            <article>
+              <em>03</em>
+              <h3>Weave</h3>
+              <p>Warp threads stay taut. The weft crosses them in a chosen binding.</p>
+            </article>
+            <article>
+              <em>04</em>
+              <h3>Finish</h3>
+              <p>Wash, press, and let the cloth settle into the handle it will keep.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div>
+          <strong>Hearthloom</strong>
+          <p>A textiles studio for cloth you can learn by touch.</p>
+        </div>
+        <p><a href="visit.html">Workshop 4, Weavers’ Yard</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
